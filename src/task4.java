@@ -8,12 +8,6 @@ public class task4 {
         reverse(n - 1, scanner);
         System.out.print(x + " ");
     }
-
-    public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
-        int n = scanner.nextInt();
-        reverse(n, scanner);
-    }
 }
 
 /*
